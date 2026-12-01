@@ -31,7 +31,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 
 #### Week 3 — Networking + Load Balancers
 - [TCP vs. UDP — Transport Protocols, Ports, and Sockets](HLD/20-tcp-vs-udp.md)
-- HTTP/1.1, HTTP/2, HTTP/3 and HTTPS
+- [HTTP/1.1 vs. HTTP/2 vs. HTTP/3 and HTTPS — Multiplexing, QUIC, TLS, and ALPN](HLD/21-http-versions-and-https.md)
 - WebSockets
 - WebRTC and Video Streaming
 - Load-Balancing Algorithms — round robin, least connections, IP hash
