@@ -33,7 +33,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [TCP vs. UDP — Transport Protocols, Ports, and Sockets](HLD/20-tcp-vs-udp.md)
 - [HTTP/1.1 vs. HTTP/2 vs. HTTP/3 and HTTPS — Multiplexing, QUIC, TLS, and ALPN](HLD/21-http-versions-and-https.md)
 - [WebSockets — Persistent, Bidirectional Communication](HLD/22-websockets.md)
-- WebRTC and Video Streaming
+- [WebRTC and Video Streaming — Real-Time Media vs. Scalable Video Delivery](HLD/23-webrtc-and-video-streaming.md)
 - Load-Balancing Algorithms — round robin, least connections, IP hash
 - Consistent Hashing
 - Proxies vs. Reverse Proxies
