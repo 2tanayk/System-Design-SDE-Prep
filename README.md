@@ -35,7 +35,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [WebSockets — Persistent, Bidirectional Communication](HLD/22-websockets.md)
 - [WebRTC and Video Streaming — Real-Time Media vs. Scalable Video Delivery](HLD/23-webrtc-and-video-streaming.md)
 - [Load Balancers and Load-Balancing Algorithms — Round Robin, Least Connections, Weighted Round Robin, IP Hash](HLD/24-load-balancers-and-load-balancing-algorithms.md)
-- Consistent Hashing
+- [Consistent Hashing — Hash Rings, Minimal Remapping, and Virtual Nodes](HLD/25-consistent-hashing.md)
 - Proxies vs. Reverse Proxies
 - Rate Limiting — token bucket and sliding window
 
