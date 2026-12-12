@@ -34,7 +34,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [HTTP/1.1 vs. HTTP/2 vs. HTTP/3 and HTTPS — Multiplexing, QUIC, TLS, and ALPN](HLD/21-http-versions-and-https.md)
 - [WebSockets — Persistent, Bidirectional Communication](HLD/22-websockets.md)
 - [WebRTC and Video Streaming — Real-Time Media vs. Scalable Video Delivery](HLD/23-webrtc-and-video-streaming.md)
-- Load-Balancing Algorithms — round robin, least connections, IP hash
+- [Load Balancers and Load-Balancing Algorithms — Round Robin, Least Connections, Weighted Round Robin, IP Hash](HLD/24-load-balancers-and-load-balancing-algorithms.md)
 - Consistent Hashing
 - Proxies vs. Reverse Proxies
 - Rate Limiting — token bucket and sliding window
