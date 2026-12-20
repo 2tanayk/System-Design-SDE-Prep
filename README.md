@@ -40,7 +40,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [Rate Limiting — Fixed Window, Token Bucket, Sliding Window, and Redis](HLD/27-rate-limiting-token-bucket-and-sliding-window.md)
 
 #### Week 4 — Message Queues + Monoliths vs. Microservices
-- Asynchronous Processing — Kafka, RabbitMQ
+- [Message Queues — Asynchronous Processing, Delivery Guarantees, Kafka, RabbitMQ and SQS](HLD/28-message-queues-kafka-rabbitmq.md)
 - Publisher–Subscriber Model
 - Monoliths vs. Microservices
 - Single Points of Failure
