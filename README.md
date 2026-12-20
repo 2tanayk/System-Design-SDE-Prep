@@ -37,7 +37,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [Load Balancers and Load-Balancing Algorithms — Round Robin, Least Connections, Weighted Round Robin, IP Hash](HLD/24-load-balancers-and-load-balancing-algorithms.md)
 - [Consistent Hashing — Hash Rings, Minimal Remapping, and Virtual Nodes](HLD/25-consistent-hashing.md)
 - [Proxies vs. Reverse Proxies — Forward Proxy, Reverse Proxy, and Load Balancing](HLD/26-proxies-vs-reverse-proxies.md)
-- Rate Limiting — token bucket and sliding window
+- [Rate Limiting — Fixed Window, Token Bucket, Sliding Window, and Redis](HLD/27-rate-limiting-token-bucket-and-sliding-window.md)
 
 #### Week 4 — Message Queues + Monoliths vs. Microservices
 - Asynchronous Processing — Kafka, RabbitMQ
