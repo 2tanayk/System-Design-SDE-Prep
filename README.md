@@ -41,7 +41,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 
 #### Week 4 — Message Queues + Monoliths vs. Microservices
 - [Message Queues — Asynchronous Processing, Delivery Guarantees, Kafka, RabbitMQ and SQS](HLD/28-message-queues-kafka-rabbitmq.md)
-- Publisher–Subscriber Model
+- [Publisher–Subscriber (Pub/Sub) Architecture](HLD/29-publisher-subscriber-pub-sub.md)
 - Monoliths vs. Microservices
 - Single Points of Failure
 - Avoiding Cascading Failures — timeouts, circuit breakers, bulkheads
