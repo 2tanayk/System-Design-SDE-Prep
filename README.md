@@ -44,7 +44,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [Publisher–Subscriber (Pub/Sub) Architecture](HLD/29-publisher-subscriber-pub-sub.md)
 - [Monoliths vs. Microservices](HLD/30-monoliths-vs-microservices.md)
 - [Single Points of Failure (SPOF)](HLD/31-single-points-of-failure.md)
-- Avoiding Cascading Failures — timeouts, circuit breakers, bulkheads
+- [Avoiding Cascading Failures — Timeouts, Retries, Circuit Breakers & Bulkheads](HLD/32-avoiding-cascading-failures.md)
 - Containerization — Docker images vs. containers
 - Strangler Fig Migration Pattern
 
