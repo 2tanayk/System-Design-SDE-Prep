@@ -43,7 +43,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [Message Queues — Asynchronous Processing, Delivery Guarantees, Kafka, RabbitMQ and SQS](HLD/28-message-queues-kafka-rabbitmq.md)
 - [Publisher–Subscriber (Pub/Sub) Architecture](HLD/29-publisher-subscriber-pub-sub.md)
 - [Monoliths vs. Microservices](HLD/30-monoliths-vs-microservices.md)
-- Single Points of Failure
+- [Single Points of Failure (SPOF)](HLD/31-single-points-of-failure.md)
 - Avoiding Cascading Failures — timeouts, circuit breakers, bulkheads
 - Containerization — Docker images vs. containers
 - Strangler Fig Migration Pattern
