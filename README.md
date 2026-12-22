@@ -45,7 +45,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [Monoliths vs. Microservices](HLD/30-monoliths-vs-microservices.md)
 - [Single Points of Failure (SPOF)](HLD/31-single-points-of-failure.md)
 - [Avoiding Cascading Failures — Timeouts, Retries, Circuit Breakers & Bulkheads](HLD/32-avoiding-cascading-failures.md)
-- Containerization — Docker images vs. containers
+- [Docker Images, Containers & Kubernetes](HLD/33-docker-images-containers-and-kubernetes.md)
 - Strangler Fig Migration Pattern
 
 #### Week 5 — Monitoring, Security + Tradeoffs
