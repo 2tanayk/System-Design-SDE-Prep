@@ -46,7 +46,7 @@ System design notes for SDE preparation, organized in the order of the study roa
 - [Single Points of Failure (SPOF)](HLD/31-single-points-of-failure.md)
 - [Avoiding Cascading Failures — Timeouts, Retries, Circuit Breakers & Bulkheads](HLD/32-avoiding-cascading-failures.md)
 - [Docker Images, Containers & Kubernetes](HLD/33-docker-images-containers-and-kubernetes.md)
-- Strangler Fig Migration Pattern
+- [Strangler Fig Migration Pattern](HLD/34-strangler-fig-migration-pattern.md)
 
 #### Week 5 — Monitoring, Security + Tradeoffs
 - Structured Logging and Monitoring Metrics
